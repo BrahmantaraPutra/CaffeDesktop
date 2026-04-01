@@ -1,0 +1,503 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VisualStudio\\EzemKafe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasirui\\pelunasanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasirui\\pelunasanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasirui\\pelunasanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasirui\\pelunasanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\kasircontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasircontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\admincontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\admincontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\adminui\\pelangganc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\pelangganc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasirui\\pelunasanc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasirui\\pelunasanc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\kasirui\\bookingc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasirui\\bookingc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasircontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasircontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\adminui\\mejac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\mejac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\adminui\\laporanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\laporanc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasirui\\bookingc.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasirui\\bookingc.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\models\\caffecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:models\\caffecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\models\\transaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:models\\transaksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\kasircontrols.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\kasircontrols.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\menuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|D:\\VisualStudio\\EzemKafe\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\ezemkafe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:ezemkafe.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\adminui\\menuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\adminui\\menuc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\forms\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:forms\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|d:\\visualstudio\\ezemkafe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31DEF71-F221-4942-B553-656FBCA18CF5}|EzemKafe.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|d:\\visualstudio\\ezemkafe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 504,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cde3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PelunasanC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\PelunasanC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.cs [Design]",
+              "RelativeToolTip": "Forms\\KasirUI\\PelunasanC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T02:57:59.223Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminControls.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminControls.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminControls.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminControls.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminControls.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:44:47.076Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KasirControls.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirControls.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.cs",
+              "RelativeToolTip": "Forms\\KasirControls.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAkwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:46:22.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KasirControls.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirControls.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.cs [Design]",
+              "RelativeToolTip": "Forms\\KasirControls.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:44:53.561Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PelunasanC.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\PelunasanC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.cs",
+              "RelativeToolTip": "Forms\\KasirUI\\PelunasanC.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T03:03:08.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MejaC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MejaC.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\MejaC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MejaC.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\MejaC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T12:42:54.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PelangganC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\PelangganC.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\PelangganC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\PelangganC.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\PelangganC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T12:43:09.961Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\MenuC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\MenuC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T12:43:01.465Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PelunasanC.Designer.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\PelunasanC.Designer.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\PelunasanC.Designer.cs",
+              "RelativeToolTip": "Forms\\KasirUI\\PelunasanC.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T04:07:54.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\BookingC.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\BookingC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\BookingC.cs [Design]",
+              "RelativeToolTip": "Forms\\KasirUI\\BookingC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T00:29:50.463Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LaporanC.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\LaporanC.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\LaporanC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\LaporanC.cs [Design]",
+              "RelativeToolTip": "Forms\\AdminUI\\LaporanC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T12:43:17.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookingC.resx",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\BookingC.resx",
+              "RelativeDocumentMoniker": "Forms\\KasirUI\\BookingC.resx",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirUI\\BookingC.resx",
+              "RelativeToolTip": "Forms\\KasirUI\\BookingC.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-31T00:29:53.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.cs [Design]",
+              "RelativeToolTip": "Forms\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:31:57.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:35:57.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CaffeContext.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Models\\CaffeContext.cs",
+              "RelativeDocumentMoniker": "Models\\CaffeContext.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Models\\CaffeContext.cs",
+              "RelativeToolTip": "Models\\CaffeContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwC4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T12:46:16.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DataConnection.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Data\\DataConnection.cs",
+              "RelativeDocumentMoniker": "Data\\DataConnection.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Data\\DataConnection.cs",
+              "RelativeToolTip": "Data\\DataConnection.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAYwHUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:29:42.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Transaksi.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Models\\Transaksi.cs",
+              "RelativeDocumentMoniker": "Models\\Transaksi.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Models\\Transaksi.cs",
+              "RelativeToolTip": "Models\\Transaksi.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:13:44.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KasirControls.Designer.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\KasirControls.Designer.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\KasirControls.Designer.cs",
+              "RelativeToolTip": "Forms\\KasirControls.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:22:19.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MenuC.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\MenuC.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\MenuC.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T06:23:43.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-30T07:09:53.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Properties\\Settings.settings",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Properties\\Settings.settings",
+              "RelativeToolTip": "Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2026-03-30T07:09:24.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EzemKafe",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\EzemKafe.csproj",
+              "RelativeDocumentMoniker": "EzemKafe.csproj",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\EzemKafe.csproj",
+              "RelativeToolTip": "EzemKafe.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-29T11:00:44.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "Models\\Menu.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Models\\Menu.cs",
+              "RelativeToolTip": "Models\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T06:49:45.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MenuC.Designer.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminUI\\MenuC.Designer.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\AdminUI\\MenuC.Designer.cs",
+              "RelativeToolTip": "Forms\\AdminUI\\MenuC.Designer.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAqwP4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T06:24:53.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "Forms\\MainForm.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\MainForm.cs",
+              "RelativeToolTip": "Forms\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:36:50.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvycAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:32:36.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.Designer.cs",
+              "RelativeToolTip": "Forms\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:31:03.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.resx",
+              "RelativeDocumentMoniker": "Forms\\LoginForm.resx",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Forms\\LoginForm.resx",
+              "RelativeToolTip": "Forms\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-29T11:31:03.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:31:00.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\VisualStudio\\EzemKafe\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\VisualStudio\\EzemKafe\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T11:00:32.78Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
